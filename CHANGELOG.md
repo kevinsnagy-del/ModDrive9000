@@ -1,8 +1,11 @@
 # Changelog
 
+## 1.6.1
+- Update all your mods together with this version.
+- POSTMORTEM's secret bosses are switched on in the game now (Mod Drive 9000 menu, POSTMORTEM's page), not on this app's Mods page.
+
 ## 1.6.0
 - Update all your mods together with this version.
-- **New option for POSTMORTEM: Activate secret bosses (very beta)** -- on the Mods page, next to the update setting. Kiwako, Naomi, Meijin, Rin, Momoko, Kommodore Suzuki and Uncle Death can turn up in your runs. They are unfinished: expect rough edges.
 - A mod's packages are smaller where they are built on your PC (POSTMORTEM's new props).
 - If the game's own server ends the game, the log now says why, so a bug report shows the reason.
 - With Debug -> Probes / logs on, short freezes (a frame stuck 150 ms to 1 s) are noted in nativehook-hitch-stacks.txt with where the game was, so a stutter report says what caused it.
