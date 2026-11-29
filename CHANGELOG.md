@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.6.0
+- Update all your mods together with this version.
+- **New option for POSTMORTEM: Activate secret bosses (very beta)** -- on the Mods page, next to the update setting. Kiwako, Naomi, Meijin, Rin, Momoko, Kommodore Suzuki and Uncle Death can turn up in your runs. They are unfinished: expect rough edges.
+- A mod's packages are smaller where they are built on your PC (POSTMORTEM's new props).
+- If the game's own server ends the game, the log now says why, so a bug report shows the reason.
+- With Debug -> Probes / logs on, short freezes (a frame stuck 150 ms to 1 s) are noted in nativehook-hitch-stacks.txt with where the game was, so a stutter report says what caused it.
+- Heavenly Designs' **Texture filtering** setting is applied from the very start of the game (the game reads its texture settings before any plug-in loads).
+- **Renderer setting:** it shows Vulkan only when DXVK's files are really in place. If the first download failed, picking Vulkan again now tries again (it used to show Vulkan while the game ran DirectX 11).
+
 ## 1.5.1
 - Update all your mods together with this version.
 - Map markers for teammates no longer jump to the middle of the map while a teammate is in a cutscene or loading.
