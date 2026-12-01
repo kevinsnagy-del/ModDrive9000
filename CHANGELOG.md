@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.0
+- **Supports the LET IT DIE update of 1 December 2026** (game 5.0.7, Steam build 27024553). Mod Drive 9000 1.6.1 and older switch every mod off on this game version: update all your mods together with this version.
+- Quitting the game no longer hangs for minutes after the window closes.
+- The game no longer stutters for a moment right after it starts (a memory check now spreads its work over many frames).
+
 ## 1.6.1
 - Update all your mods together with this version.
 - POSTMORTEM's secret bosses are switched on in the game now (Mod Drive 9000 menu, POSTMORTEM's page), not on this app's Mods page.
