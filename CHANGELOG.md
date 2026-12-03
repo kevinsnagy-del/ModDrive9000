@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.1
+- Update all your mods together with this version.
+- **No more endless freeze when a floor is missing a piece of scenery.** The game could stop on a hidden developer message box behind the fullscreen window (seen when continuing a run into one of POSTMORTEM's boss rooms); that message is now answered by itself.
+- The background memory check costs less per frame.
+- New calls for the plug-ins (POSTMORTEM 0.9.25-beta needs them).
+
 ## 1.7.0
 - **Supports the LET IT DIE update of 1 December 2026** (game 5.0.7, Steam build 27024553). Mod Drive 9000 1.6.1 and older switch every mod off on this game version: update all your mods together with this version.
 - Quitting the game no longer hangs for minutes after the window closes.
