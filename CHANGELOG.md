@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.2
+- Works with all your current mods.
+- The background memory check costs less per frame.
+
 ## 1.7.1
 - Update all your mods together with this version.
 - **No more endless freeze when a floor is missing a piece of scenery.** The game could stop on a hidden developer message box behind the fullscreen window (seen when continuing a run into one of POSTMORTEM's boss rooms); that message is now answered by itself.
