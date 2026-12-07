@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.3
+- Works with all your current mods.
+- **Quitting the game no longer leaves it running in the background.** Steam could keep showing the game as running after you quit, with no window, and Stop in Steam could not end it. (A background frame-time check could leave the game's main thread paused while it was quitting.)
+
 ## 1.7.2
 - Works with all your current mods.
 - The background memory check costs less per frame.
