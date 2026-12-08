@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.4
+- Works with all your current mods.
+- Crash reports name the code that called into nothing (a rare crash while a floor loads left no clue before).
+
 ## 1.7.3
 - Works with all your current mods.
 - **Quitting the game no longer leaves it running in the background.** Steam could keep showing the game as running after you quit, with no window, and Stop in Steam could not end it. (A background frame-time check could leave the game's main thread paused while it was quitting.)
