@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.5
+- Works with all your current mods. Let Us Die 0.9.23-beta needs this version.
+- Two mods can now hook the same game function (Let Us Die and POSTMORTEM both need one of the game server's).
+
 ## 1.7.4
 - Works with all your current mods.
 - Crash reports name the code that called into nothing (a rare crash while a floor loads left no clue before).
