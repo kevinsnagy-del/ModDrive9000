@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.0
+- **Supports the LET IT DIE update of 14 December 2026** (game 5.0.8, Steam build 27277371). Mod Drive 9000 1.7.5 and older switch every mod off on this game version: update all your mods together with this version.
+- Co-op ready check: once everyone is ready, the ready-check list stays on screen, all ticked, as **EVERYONE IS READY** until the floor changes (Let Us Die no longer shows a pop-up for each answer).
+
 ## 1.7.5
 - Works with all your current mods. Let Us Die 0.9.23-beta needs this version.
 - Two mods can now hook the same game function (Let Us Die and POSTMORTEM both need one of the game server's).
