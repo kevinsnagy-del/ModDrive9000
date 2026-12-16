@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.1
+- The new versions of DeatHUD, Heavenly Designs, POSTMORTEM and Let Us Die need this version.
+- **PlayStation controllers without Steam Input work with the mods' own buttons and prompts.** The game reads a DualSense or DualShock 4 directly, and the mods only looked for an Xbox-style controller.
+- **Keyboard and PlayStation controllers can answer a mod's prompt.** A prompt that hides its button from the game could miss the press.
+
 ## 1.8.0
 - **Supports the LET IT DIE update of 14 December 2026** (game 5.0.8, Steam build 27277371). Mod Drive 9000 1.7.5 and older switch every mod off on this game version: update all your mods together with this version.
 - Co-op ready check: once everyone is ready, the ready-check list stays on screen, all ticked, as **EVERYONE IS READY** until the floor changes (Let Us Die no longer shows a pop-up for each answer).
