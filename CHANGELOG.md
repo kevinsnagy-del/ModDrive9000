@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.2
+- The new versions of POSTMORTEM and Let Us Die need this version.
+- Fixed two timers that could wait far too long once in a while.
+
 ## 1.8.1
 - The new versions of DeatHUD, Heavenly Designs, POSTMORTEM and Let Us Die need this version.
 - **PlayStation controllers without Steam Input work with the mods' own buttons and prompts.** The game reads a DualSense or DualShock 4 directly, and the mods only looked for an Xbox-style controller.
