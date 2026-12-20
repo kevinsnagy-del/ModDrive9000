@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.4
+- The new versions of POSTMORTEM and Let Us Die need this version.
+- **Two installs at the same time can no longer get in each other's way.** The second one stops and says so.
+- With Let Us Die switched off, its settings in your save are only cleared when you are really not in co-op.
+- Starting the game is safer: the mods are switched on together once all of them are loaded.
+
 ## 1.8.3
 - The new versions of POSTMORTEM and Let Us Die need this version.
 - **Co-op and several menus work again on PCs that have not been restarted for weeks.** After about 25 days without a real restart ("Shut down" does not count), teammates could not see you and the Multiplayer button did nothing.
