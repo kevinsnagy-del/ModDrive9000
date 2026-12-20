@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.8.3
+- The new versions of POSTMORTEM and Let Us Die need this version.
+- **Co-op and several menus work again on PCs that have not been restarted for weeks.** After about 25 days without a real restart ("Shut down" does not count), teammates could not see you and the Multiplayer button did nothing.
+- **An install that is cut off repairs itself.** After a power cut, a full disk or a closed app, the next start puts the original files back and goes on.
+- **"Remove Mod Drive 9000 completely" in Settings** puts the original game back and takes out every mod, the loader and the app itself. Your save backups stay.
+- **Uninstalling after a game update** no longer puts old game files over the new ones.
+- **Two quick double-clicks open one app,** and it cannot be closed in the middle of an install.
+- **The app says what is really wrong:** an interrupted change, files changed by another mod, updates that are not in the game yet, or no internet connection.
+- **One failed download no longer stops the others.**
+- Pressing Enter in the bug report's contact field sends the report. It used to close it unsent, and more private data is removed from the logs.
+- "Do not check for updates" really does not check, and automatic updates go in after you close the game.
+- Vulkan is switched back when its download fails.
+- With Let Us Die switched off after a co-op session that crashed, the game no longer keeps empty floors and dead boss buttons.
+- With POSTMORTEM switched off, its entry is no longer on the title menu, where it started your normal save.
+- Holding up on the D-pad marks a moment for a bug report only while you play, not in menus.
+- **Reach me on Discord:** the new Discord button shows my name to copy.
+- **Bug reports and feedback:** choose whether you want a reply on Discord, by e-mail or not at all.
+- **The game uses less memory.** Two small leaks grew with every frame and every floor, and the mod loader's own record of the last minutes is much smaller.
+- **No more huge files after a freeze.** A frozen game could leave reports of 285 MB each in the game folder.
+- A rare freeze at the start of the game is gone, and menus of the mods answer again after going back to the title.
+- Mod switches are remembered when the game's folder has letters like å, é or ü in its name.
+- **Settings files are safe in a crash,** for every mod.
+- **Messages stay inside their box.** Lines are now broken by the real width of the letters.
+
 ## 1.8.2
 - The new versions of POSTMORTEM and Let Us Die need this version.
 - Fixed two timers that could wait far too long once in a while.
