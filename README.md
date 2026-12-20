@@ -41,7 +41,7 @@ Everything is in one window, `ModDriveInstaller\ModDrive9000.exe`:
 | **Mods** | What is installed and whether updates are out. Tick the mods you want to update, apply them to the game, or remove one (its files and its game-file changes). |
 | **Health check** | Checks every file Mod Drive manages (game files, packages, plug-in files, backups, saves) and repairs what it can, re-downloading damaged plug-in files. |
 | **Backups** | Your save backups, the normal save **and** the POSTMORTEM save. Back up now, or restore both or just one. Saves are backed up automatically before every install, update and uninstall; the newest 10 are kept. |
-| **Settings** | A GitHub token (only while a mod's page is private), folders, and uninstalling everything. |
+| **Settings** | A GitHub token (only while a mod's page is private), folders, taking the mods out of the game files, and removing Mod Drive 9000 completely. |
 
 The window needs Microsoft Edge, which is part of Windows 10 and 11; without it the app opens in your default browser. Command-line versions of every action are in `ModDriveInstaller\cmd`.
 
@@ -51,7 +51,7 @@ Steam replaces the patched game files, so the mods switch off. If the new game v
 
 When support for the new version is out, update and apply in the app. Nothing large is downloaded again, because the mods are rebuilt from your own files.
 
-**Supported game version:** Steam build 27024553 (game 5.0.7, the 1 December 2026 update).
+**Supported game version:** Steam build 27277371 (game 5.0.8, the 14 December 2026 update).
 
 ## Notes
 
