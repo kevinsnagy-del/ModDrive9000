@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.5
+- The new versions of every plug-in need this version.
+- **Bug reports are one file.** The summary is inside the log archive, and a freeze report goes along when there is one. Your user name, Steam IDs and mail addresses are blacked out first.
+- Two mods can add their own line to the same game text.
+- A button filtered by two mods at once stays filtered.
+
 ## 1.8.4
 - The new versions of POSTMORTEM and Let Us Die need this version.
 - **Two installs at the same time can no longer get in each other's way.** The second one stops and says so.
