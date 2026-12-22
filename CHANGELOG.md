@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8.6
+- **Your saves are backed up while you play.** The game copies both saves and POSTMORTEM's progress every 20 minutes when something changed, never in the middle of a POSTMORTEM run. The Backups page lists the copies and restores them.
+- **A backup holds all of POSTMORTEM now:** hub upgrades, coins, achievements and the freezer too. It used to hold only the save file.
+- **A damaged or missing POSTMORTEM save repairs itself.** Its newest whole copy takes its place before the game reads it, and the waiting room says so once.
+- The health check notices a damaged save, not only an empty one, and a damaged one is never restored.
+- Updating one mod updates Mod Drive 9000 with it when the mod needs that. The update used to fail.
+- Uninstalling puts every original file back also after an interrupted install.
+- Taking out Heavenly Designs while Vulkan is on gives the renderer back to the game. It used to stay on DirectX 11.
+- Bug reports keep the whole log of your last session. Old traces are shortened first.
+
 ## 1.8.5
 - The new versions of every plug-in need this version.
 - **Bug reports are one file.** The summary is inside the log archive, and a freeze report goes along when there is one. Your user name, Steam IDs and mail addresses are blacked out first.
