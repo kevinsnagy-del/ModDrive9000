@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.8.7
+- The new versions of every plug-in need this version.
+- **A rare freeze at the start of the game is gone** (a window with "Pure virtual function being called", then no title screen).
+- **A likely cause of another rare freeze is gone:** the picture never came up after starting the game.
+- **Automatic save backups are made again.** With POSTMORTEM installed, version 1.8.6 could stop making them without saying so.
+- **Works in a game folder with letters of another language** in its path.
+- Mods you switched off stay off, also when another program holds the settings file at the start.
+- Options changed while you play without the mods are kept when you start with them again.
+- The last page of a long settings list can be left with up / down again.
+- Removing POSTMORTEM can no longer leave its items in the normal game when something goes wrong on the way.
+- **Your normal save is cleaned of POSTMORTEM items.** Before POSTMORTEM 0.9.35 its mushrooms could grow in the normal game. Every install or update now takes such items out of the normal save, after a backup, and so does removing the mod. Without the mod the game could close when a fighter wore one.
+- **You choose what happens to your POSTMORTEM save** when you remove the mod: it stays, or it goes with its upgrades and coins.
+- Your place on the leaderboard stays yours, also after "Remove completely" and a new installation.
+- "Remove completely" also removes the log and freeze files.
+- A slow PC no longer writes freeze reports while it is only loading.
+- **A POSTMORTEM save you put back from a backup stays.** After START OVER the next start could empty it again.
+
 ## 1.8.6
 - **Your saves are backed up while you play.** The game copies both saves and POSTMORTEM's progress every 20 minutes when something changed, never in the middle of a POSTMORTEM run. The Backups page lists the copies and restores them.
 - **A backup holds all of POSTMORTEM now:** hub upgrades, coins, achievements and the freezer too. It used to hold only the save file.
