@@ -45,6 +45,8 @@ Everything is in one window, `ModDriveInstaller\ModDrive9000.exe`:
 
 The window needs Microsoft Edge, which is part of Windows 10 and 11; without it the app opens in your default browser. Command-line versions of every action are in `ModDriveInstaller\cmd`.
 
+Remove mods in this window, not by deleting files or with Steam's file check: the app also takes items that only exist in POSTMORTEM out of your normal save. Without that, the game can close when a fighter wears one.
+
 ## When LET IT DIE updates
 
 Steam replaces the patched game files, so the mods switch off. If the new game version is one Mod Drive 9000 does not know yet, the game asks once: **"Do you want to quit the game and open Mod Drive 9000?"** Choose Yes, and the app opens as soon as the game has closed and checks for an update. Choose No to keep playing unmodded.
