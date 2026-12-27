@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.8
+- "More info" on a mod lists everything it does.
+- The question after a game update says what happens next.
+- Goes with POSTMORTEM 0.9.40-beta and Let Us Die 0.9.33-beta.
+- A button held while a window closes no longer counts for the next window.
+- **Switching between your normal save and POSTMORTEM at the title keeps everything.** The last changes could be lost when the game had not saved them yet.
+- Fixed a rare freeze and a rare crash.
+
 ## 1.8.7
 - The new versions of every plug-in need this version.
 - **A rare freeze at the start of the game is gone** (a window with "Pure virtual function being called", then no title screen).
