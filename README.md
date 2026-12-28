@@ -18,6 +18,7 @@ Mod Drive 9000 loads plug-ins (DLLs) into the game and lists them on a **Mod Dri
 - **The installer** applies every mod's pack to your own copy of the game files, after checking they are an unmodified, supported version, and backs them up first.
 - **Updates** for Mod Drive 9000 and every plug-in, from their GitHub releases, checked and verified before anything is replaced.
 - **Health check and repair** of every file Mod Drive manages.
+- **Works beside Let It Revive:** its quests, gear and database changes stay, and its event calendar can run together with your mods (Settings > Let It Revive).
 - **Save backups**, automatic and on demand, for the normal save and the POSTMORTEM save, restorable together or one at a time.
 - **Quick start:** the splash screens, title movies, the Death Drive logo and the press-any-key screen are skipped (straight to the title menu), and the title's two fixed 1.25 s pauses when a game starts are gone.
 - **Game updates handled:** when LET IT DIE updates, the game asks once whether to quit and open Mod Drive 9000, which then looks for support for the new version.
