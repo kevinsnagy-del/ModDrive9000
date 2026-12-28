@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8.9
+- Goes with POSTMORTEM 0.9.41-beta and Let Us Die 0.9.34-beta.
+- **Works beside Let It Revive.** Its quests, gear and database changes stay when you install, update or remove mods here, and its gear stays in your normal save.
+- **Let It Revive's calendar can run together with your mods:** Settings > Let It Revive, then pick your LetItRevive.exe. Its events stay out of POSTMORTEM.
+- **The collab pack is a choice now:** a tick box under POSTMORTEM on the Mods page. If you have it already, it stays on.
+- Before collab gear in a POSTMORTEM save becomes plain gear, because the pack is gone, a save backup is made that the game never clears.
+- The chosen line on the Mods pages has one yellow frame. It looked like two frames side by side.
+- The last name in the ready list of a party is no longer gray after that player said yes.
+- "Remove completely" leaves Let It Revive's calendar file switched off when the game went down while loading it.
+
 ## 1.8.8
 - "More info" on a mod lists everything it does.
 - The question after a game update says what happens next.
