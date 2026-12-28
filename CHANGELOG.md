@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.8.10
+- Gear in the normal save is only taken for Let It Revive's when Let It Revive's own list says so. Using only its calendar no longer counts.
+- Repair keeps Let It Revive's calendar file instead of writing over it.
+- Restoring a backup that holds only the POSTMORTEM save says what stays as it is.
+- **Several Steam accounts on one PC:** restoring a backup of the normal save only touches the account that plays. The others went back in time with it.
+- Save backups: a backup that lost a file no longer counts as "nothing changed", and a PC clock that was set back no longer makes the newest backup the first one cleared away.
+- An update that stops halfway keeps Start closed until the mods are applied.
+- Opening an older download no longer puts an older Mod Drive 9000 over a newer one.
+- When another tool was cut off while writing the game's database, its half-written change is undone before the mods go in. The database could break.
+- When Let It Revive's full reset brings our rows back after an uninstall, they are taken out again. Applying the mods failed.
+- "Remove completely" leaves another program's dinput8.dll alone.
+- Bug reports hide the names of players from the community waiting room.
+
 ## 1.8.9
 - Goes with POSTMORTEM 0.9.41-beta and Let Us Die 0.9.34-beta.
 - **Works beside Let It Revive.** Its quests, gear and database changes stay when you install, update or remove mods here, and its gear stays in your normal save.
