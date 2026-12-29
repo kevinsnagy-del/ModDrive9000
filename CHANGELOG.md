@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.8.11
+- **The game always runs on DirectX 9 now.** DirectX 11 and Vulkan are no longer offered: neither ever got as far as the title screen in our tests. If you had picked one, you are back on DirectX 9, and the next time the mods are applied the Vulkan files are taken out again.
+
 ## 1.8.10
 - Gear in the normal save is only taken for Let It Revive's when Let It Revive's own list says so. Using only its calendar no longer counts.
 - Repair keeps Let It Revive's calendar file instead of writing over it.
