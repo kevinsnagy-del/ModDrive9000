@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.9.0
+**New in the list**
+- **Post7** (beta), an unofficial killer7 expansion for POSTMORTEM. It needs killer7 installed on Steam.
+
+**Mods by other people**
+- **A second tab, Other mods.** Add a zip or a file there: database mods, changed game files and plug-ins are recognized by themselves and go into the normal game together with yours.
+- **See what a mod changes** before you play, entry by entry. A mod that overlaps with another one, or is likely to crash the game, is marked. A warning never stops you.
+- **Order:** every mod has a number. Where two change the same thing, the higher one counts.
+- **Settings:** a mod that brings settings can be adjusted in the window, and its values go back with one button.
+- **Mod lists:** save which mods are on, their order and their settings, and switch between lists.
+
+**POSTMORTEM stays fair**
+- POSTMORTEM's ranked save now reads a game database of its own, so a mod in the normal game cannot change a ranked run.
+- **"Use my mods in POSTMORTEM (unranked)"** in POSTMORTEM's row gives you a second POSTMORTEM save with every mod in it. The ranked save waits beside it, untouched.
+- **Make ready for ranked** looks for changed files that would keep your runs off the leaderboard and switches them off.
+
+**Fixed**
+- A button could stay pressed after a menu of ours closed.
+- Two mods that change the same function of the game no longer push each other out.
+- Yes / No questions no longer run out over the edges of their box.
+- The list of mods has a new look.
+
 ## 1.8.11
 - **The game always runs on DirectX 9 now.** DirectX 11 and Vulkan are no longer offered: neither ever got as far as the title screen in our tests. If you had picked one, you are back on DirectX 9, and the next time the mods are applied the Vulkan files are taken out again.
 
