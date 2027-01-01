@@ -10,12 +10,14 @@ Mod Drive 9000 loads plug-ins (DLLs) into the game and lists them on a **Mod Dri
 | [Heavenly Designs](https://github.com/kevinsnagy-del/HeavenlyDesigns) | Visuals and performance |
 | [POSTMORTEM](https://github.com/kevinsnagy-del/Postmortem) *(beta)* | A roguelike mode with its own save |
 | [Let Us Die](https://github.com/kevinsnagy-del/LetUsDie) *(beta)* | Online co-op through Steam |
+| [Post7](https://github.com/kevinsnagy-del/Post7) *(beta)* | An unofficial killer7 expansion for POSTMORTEM. Requires killer7 installed on Steam |
 
 ## Features
 
 - **The Mod Drive 9000 tab** in the game's options screen: every installed plug-in with its details (X) and an on / off switch (Y), and each plug-in's own options page.
 - **A plug-in host** with a stable plug-in API: plug-ins are DLLs dropped into `Binaries\Win64\ModDrive`.
 - **The installer** applies every mod's pack to your own copy of the game files, after checking they are an unmodified, supported version, and backs them up first.
+- **Mods by other people:** a tab of their own takes database mods, changed game files and plug-ins. It shows what each one changes, warns when two overlap, and lets you set their order and save whole lists. POSTMORTEM's ranked save is not affected by them.
 - **Updates** for Mod Drive 9000 and every plug-in, from their GitHub releases, checked and verified before anything is replaced.
 - **Health check and repair** of every file Mod Drive manages.
 - **Works beside Let It Revive:** its quests, gear and database changes stay, and its event calendar can run together with your mods (Settings > Let It Revive).
@@ -40,6 +42,7 @@ Everything is in one window, `ModDriveInstaller\ModDrive9000.exe`:
 | Section | What it does |
 |---|---|
 | **Mods** | What is installed and whether updates are out. Tick the mods you want to update, apply them to the game, or remove one (its files and its game-file changes). |
+| **Other mods** | The second tab of the same page: mods made by other people. Add a zip or a file, see what it changes, switch it, order it, adjust its settings. |
 | **Health check** | Checks every file Mod Drive manages (game files, packages, plug-in files, backups, saves) and repairs what it can, re-downloading damaged plug-in files. |
 | **Backups** | Your save backups, the normal save **and** the POSTMORTEM save. Back up now, or restore both or just one. Saves are backed up automatically before every install, update and uninstall; the newest 10 are kept. |
 | **Settings** | A GitHub token (only while a mod's page is private), folders, taking the mods out of the game files, and removing Mod Drive 9000 completely. |
